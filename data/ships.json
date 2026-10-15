@@ -3070,5 +3070,17 @@
     "flyable_date": "2026-09-16",
     "status": "flyable",
     "role": "fighter"
+  },
+  {
+    "id": "constellation-mkv-centaurus",
+    "name": "Constellation MkV Centaurus",
+    "manufacturer": "Roberts Space Industries",
+    "manufacturer_short": "RSI",
+    "announced": "2026-10-14",
+    "announced_uncertain": true,
+    "flyable_patch": "Alpha 4.10.2",
+    "flyable_date": "2026-10-14",
+    "status": "flyable",
+    "role": "fighter"
   }
 ]
