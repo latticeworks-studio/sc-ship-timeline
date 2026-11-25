@@ -162,10 +162,10 @@
     "manufacturer_short": "RSI",
     "announced": "2023-08-01",
     "announced_uncertain": true,
-    "flyable_patch": null,
-    "flyable_date": null,
-    "status": "unreleased",
-    "role": "support"
+    "flyable_patch": "Alpha 4.10.3",
+    "flyable_date": "2026-11-13",
+    "status": "flyable",
+    "role": "freight"
   },
   {
     "id": "hornet-f7c",
@@ -1650,9 +1650,9 @@
     "manufacturer_short": "Anvil",
     "announced": "2020-10-10",
     "announced_uncertain": false,
-    "flyable_patch": null,
-    "flyable_date": null,
-    "status": "unreleased",
+    "flyable_patch": "Alpha 4.10.3",
+    "flyable_date": "2026-11-15",
+    "status": "flyable",
     "role": "dropship"
   },
   {
@@ -3082,5 +3082,29 @@
     "flyable_date": "2026-10-14",
     "status": "flyable",
     "role": "fighter"
+  },
+  {
+    "id": "marauder",
+    "name": "Marauder",
+    "manufacturer": "Drake Interplanetary",
+    "manufacturer_short": "Drake",
+    "announced": "2026-11-17",
+    "announced_uncertain": true,
+    "flyable_patch": "Alpha 4.10.3",
+    "flyable_date": "2026-11-17",
+    "status": "flyable",
+    "role": "fighter"
+  },
+  {
+    "id": "hyun",
+    "name": "Hyun",
+    "manufacturer": "Gatac Manufacture",
+    "manufacturer_short": "Gatac",
+    "announced": "2026-11-21",
+    "announced_uncertain": true,
+    "flyable_patch": "Alpha 4.10.3",
+    "flyable_date": "2026-11-21",
+    "status": "flyable",
+    "role": "salvage"
   }
 ]
