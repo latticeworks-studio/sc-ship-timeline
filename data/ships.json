@@ -1476,18 +1476,6 @@
     "role": "ground"
   },
   {
-    "id": "utc",
-    "name": "UTC",
-    "manufacturer": "Greycat Industrial",
-    "manufacturer_short": "Greycat",
-    "announced": "2025-01-01",
-    "announced_uncertain": true,
-    "flyable_patch": "Alpha 4.7.1",
-    "flyable_date": "2026-04-08",
-    "status": "flyable",
-    "role": "ground"
-  },
-  {
     "id": "vanguard-hoplite",
     "name": "Vanguard Hoplite",
     "manufacturer": "Aegis Dynamics",
@@ -3106,5 +3094,17 @@
     "flyable_date": "2026-11-21",
     "status": "flyable",
     "role": "salvage"
+  },
+  {
+    "id": "m60",
+    "name": "M60",
+    "manufacturer": "Origin Jumpworks",
+    "manufacturer_short": "Origin",
+    "announced": "2026-12-15",
+    "announced_uncertain": true,
+    "flyable_patch": "5.0",
+    "flyable_date": "2026-12-15",
+    "status": "flyable",
+    "role": "fighter"
   }
 ]
