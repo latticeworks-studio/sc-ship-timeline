@@ -3102,7 +3102,7 @@
     "manufacturer_short": "Origin",
     "announced": "2026-12-15",
     "announced_uncertain": true,
-    "flyable_patch": "5.0",
+    "flyable_patch": "Alpha 5.0",
     "flyable_date": "2026-12-15",
     "status": "flyable",
     "role": "fighter"
